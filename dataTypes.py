@@ -37,3 +37,15 @@ if num>1:
           break
     else:
         print(num,"yeahh its a prime bnumber Boss")
+        
+        
+#lets make a dumb calculateor like a friendship calculator 
+print("***************--**-*-Welcome to Friendship Calculator-**-*-***************");
+friend1=input("Enter the first friend's name: ").strip(); 
+friend2=input("Enter the second firend's name: ").strip();
+combined_names=(friend1+friend2).lower();
+friendShip_score=sum(ord(character)for character in combined_names)
+friendship_percentage=friendShip_score%101
+
+print(f"the friendship score between {friend1} and {friend2} is:{friendship_percentage}%");
+print("all rights reserved to Preetesh Biswas")
