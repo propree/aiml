@@ -29,6 +29,8 @@ for i in range(10):
 #prime number 
 num= int(input("Enter a number BOss :  "))
 
+
+
 if num>1:
     for i in range(2,num-1):
       if(num%i==0):
