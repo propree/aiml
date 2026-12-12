@@ -1,5 +1,5 @@
 # i know these are basics but most essentials 
-
+import re
 
 
 #*****split
@@ -18,4 +18,11 @@ print(result)  #['i', 'am', 'preetesh', 'biswas']
 
 words=["i","am","preetesh","biswas"]
 result2 =" ".join(words)
-print(result2)
+print(result2)  #i am preetesh biswas
+
+
+#Regular expressions 
+text ="i am preetesh and i have 3 laptops and 2 phones"
+result3 = re.search(r"\d+",text)
+if result3:
+    print("Found a number:", result3.start())
