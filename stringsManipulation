@@ -1,0 +1,4 @@
+# i know these are basics but most essentials 
+text ="i am preetesh biswas"
+ result =text.split() 
+ print

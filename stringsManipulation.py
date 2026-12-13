@@ -26,3 +26,6 @@ text ="i am preetesh and i have 3 laptops and 2 phones"
 result3 = re.search(r"\d+",text)
 if result3:
     print("Found a number:", result3.start())
+    
+
+    

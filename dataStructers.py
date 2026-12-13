@@ -83,3 +83,5 @@ for i in reversed(pree):
     
     
 print("the unique elements are : ",empty_set)
+
+#but keep in mnid that sets are unordered so the order of the elements will not be preserve smjhe
