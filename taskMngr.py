@@ -49,7 +49,7 @@ def delete_task(tasks):
     task_id= int(input("Enter the task id to Delete : "))
     if task_id in tasks:
         deleted_task=tasks.pop(task_id)
-        print(f" Task '{tasks[task_id]['title']}' deleted! ")
+        print(f"Task '{deleted_task['title']}' deleted! ")
     else :
         print(f"Task-Id -'{task_id}' not found ")
         
