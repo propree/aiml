@@ -7,4 +7,4 @@ data={
 df=pd.DataFrame(data)
 print("original Dataset \n",df);
 grouped=df.groupby("class").mean()
-print(grouped)
+print(grouped) 
